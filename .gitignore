@@ -1,0 +1,8 @@
+node_modules
+dist
+out
+.vite
+oauth-credentials.json
+tokens.json
+.env
+.DS_Store

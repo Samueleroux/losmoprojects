@@ -1,0 +1,290 @@
+[
+  {
+    "id": "P001", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Arrow Connect", "date_livraison": "01/11/2025",
+      "client_direct": "Socialy", "client_final": "Arrow",
+      "brief": "Keynote augmenté Eric et Michel. Application Windows.",
+      "tech_logicielles": "", "materiel": "", "perimetre_losmo": "conception, production complète",
+      "lieu": "", "nature": "", "duree_exploitation": "", "secteur": "événementiel",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "liens": "", "notes": ""
+    }
+  },
+  {
+    "id": "P002", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Luxury 2035", "date_livraison": "05/06/2025",
+      "client_direct": "EY-FaberNovel", "client_final": "",
+      "brief": "Exposition Luxury 2035 : plusieurs artefacts, design fiction sur le luxe en 2035.",
+      "tech_logicielles": "", "materiel": "Application Windows", "perimetre_losmo": "conception, production complète",
+      "secteur": "événementiel", "nda": "oui",
+      "notes": "Confidentiel — à mettre en présentation privée seulement.",
+      "lieu": "", "nature": "éphémère", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "credits": "", "liens": ""
+    }
+  },
+  {
+    "id": "P003", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Clic Challenge", "date_livraison": "14/04/2025",
+      "client_direct": "Seven", "client_final": "CIC",
+      "brief": "Clic Challenge — application Windows. Décliné aussi pour Paris Games Week en novembre 2025.",
+      "tech_logicielles": "", "materiel": "Application Windows", "perimetre_losmo": "partie technique",
+      "secteur": "activation de marque",
+      "lieu": "", "nature": "itinérant", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "liens": "", "notes": ""
+    }
+  },
+  {
+    "id": "P004", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Watches & Wonders 2025 — Diver Lab", "date_livraison": "04/03/2025",
+      "client_direct": "Parti Pris", "client_final": "Ulysse Nardin",
+      "brief": "4 bornes en mode laboratoire autour de la montre Diver pour Watches & Wonders 2025 : poids, squeletonization, punching ball, waterproof.",
+      "tech_logicielles": "", "materiel": "4 bornes Windows interactives", "perimetre_losmo": "production complète",
+      "secteur": "événementiel",
+      "liens": "https://www.ulysse-nardin.com/fr-ch/event/watches-and-wonders-2025\nhttps://partipris.com/en/projects/types-en/retail-e-retail-retailtainment/ulysse-nardin/",
+      "lieu": "Genève (Watches & Wonders)", "nature": "éphémère", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Parti Pris", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "4 bornes", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "notes": ""
+    }
+  },
+  {
+    "id": "P005", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Bus Tour LED — The Ordinary", "date_livraison": "21/11/2024",
+      "client_direct": "Parti Pris", "client_final": "The Ordinary",
+      "brief": "Installation LED sur un bus tour.",
+      "tech_logicielles": "", "materiel": "Arduino, LED", "perimetre_losmo": "partie technique",
+      "secteur": "activation de marque",
+      "lieu": "", "nature": "itinérant", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Parti Pris", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "liens": "", "notes": ""
+    }
+  },
+  {
+    "id": "P006", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "LV Vending Machine", "date_livraison": "29/07/2024",
+      "client_direct": "Superbien", "client_final": "Louis Vuitton",
+      "brief": "Application Unity pour vending machine LV : mécanique applicative, intégration des écrans et transitions, video manager, contrôle DMX (lumières et scénarios aléatoires), sound design, QR code dynamique vers WeChat, tracking statistiques d'utilisation, documentation déploiement et installateur Windows.",
+      "tech_logicielles": "Unity", "materiel": "Écrans, contrôleur DMX, lumières, audio", "devs_custom": "Mécanique applicative, intégration écrans/transitions, video manager, contrôle DMX, sound design, QR code dynamique WeChat, tracking stats, installateur Windows",
+      "perimetre_losmo": "partie technique",
+      "secteur": "retail",
+      "liens": "https://www.superbien.studio/projects/louis-vuitton-vending-machine",
+      "lieu": "Chine", "nature": "itinérant", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Superbien",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "notes": ""
+    }
+  },
+  {
+    "id": "P007", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "The Digital Forge", "date_livraison": "22/11/2023",
+      "client_direct": "Superbien", "client_final": "Hublot",
+      "brief": "Site web : « get your fusion creation ».",
+      "tech_logicielles": "Web", "materiel": "", "perimetre_losmo": "partie technique",
+      "secteur": "activation de marque",
+      "liens": "https://www.superbien.studio/projects/digital-client-experience-hublot",
+      "lieu": "", "nature": "permanent", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Superbien", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "notes": ""
+    }
+  },
+  {
+    "id": "P008", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Fabulous Journey EOY Photobooth", "date_livraison": "16/11/2023",
+      "client_direct": "Merci Michel", "client_final": "Cartier",
+      "brief": "Photobooth studio avec ventilateur, éclairage DMX, serveur email local, impression sur place.",
+      "tech_logicielles": "", "materiel": "Photobooth, ventilateur, éclairage DMX, serveur email local, imprimante",
+      "perimetre_losmo": "partie technique", "secteur": "événementiel",
+      "lieu": "", "nature": "éphémère", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Merci Michel", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "liens": "", "notes": ""
+    }
+  },
+  {
+    "id": "P009", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "FREAK — Watches & Wonders", "date_livraison": "16/04/2024",
+      "client_direct": "Parti Pris", "client_final": "Ulysse Nardin",
+      "brief": "4 applications pour Watches & Wonders : 2001, Nomad, OPS, ONE. Vidéo-projection, film tactile, IA, animations UI.",
+      "tech_logicielles": "", "materiel": "Vidéo-projection, film tactile",
+      "devs_custom": "4 applications (2001, Nomad, OPS, ONE), IA, animations UI",
+      "perimetre_losmo": "production complète", "secteur": "événementiel",
+      "lieu": "Genève (Watches & Wonders)", "nature": "éphémère", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Parti Pris",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "4 applications", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "liens": "", "notes": ""
+    }
+  },
+  {
+    "id": "P010", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Bibliothèque Magique", "date_livraison": "30/10/2023",
+      "client_direct": "ultranoir", "client_final": "Cité Internationale de la Langue Française",
+      "brief": "Installation muséographique permanente. 7 ordinateurs, 56 écrans HD synchronisés, Kinect Azure, backoffice, matrice vidéo, sound design, sol LED, OnlyView.",
+      "tech_logicielles": "Unity", "materiel": "7 ordinateurs, 56 écrans HD synchronisés, Kinect Azure, matrice vidéo, sol LED, OnlyView, audio multicanal",
+      "devs_custom": "Synchro multi-machines, backoffice, intégration matrice vidéo, reconnaissance gestuelle Kinect Azure",
+      "perimetre_losmo": "partie technique", "secteur": "muséographie",
+      "lieu": "Château de Villers-Cotterêts", "nature": "permanent", "duree_exploitation": "Depuis octobre 2023",
+      "liens": "https://themill.com/the-mill-plus/work/cite-internationale-de-la-langue-francaise/\nhttps://www.ultranoir.com/en/works/the-magic-library-1554.html",
+      "notes": "Référence muséographique principale de Losmo.",
+      "public_cible": "Grand public, scolaires", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "ultranoir, The Mill",
+      "defis_techniques": "Synchronisation de 56 écrans HD pilotés par 7 machines",
+      "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "56 écrans HD, 7 machines", "frequentation": "", "engagement": "",
+      "nda": "non", "credits": "ultranoir, The Mill"
+    }
+  },
+  {
+    "id": "P011", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Photobooth Louis XIII", "date_livraison": "29/12/2022",
+      "client_direct": "Superbien", "client_final": "Louis XIII",
+      "brief": "Photobooth Louis XIII.",
+      "tech_logicielles": "", "materiel": "Photobooth", "perimetre_losmo": "partie technique",
+      "secteur": "activation de marque",
+      "liens": "https://www.superbien.studio/projects/swirling-video-platform-louis-xiii",
+      "lieu": "", "nature": "itinérant", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Superbien", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "notes": ""
+    }
+  },
+  {
+    "id": "P012", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "La Vie est Belle — Immersive Box", "date_livraison": "14/09/2022",
+      "client_direct": "Superbien", "client_final": "Lancôme",
+      "brief": "Infinite mirror box avec personnalisation de contenu, partage via QR code et site mobile dédié au partage.",
+      "tech_logicielles": "Unity, Web", "materiel": "Mirror box, écrans, lumières",
+      "devs_custom": "Personnalisation contenu, génération QR code, site mobile de partage",
+      "perimetre_losmo": "partie technique", "secteur": "activation de marque",
+      "liens": "https://www.superbien.studio/projects/lancome-immersive-box\nhttps://99layers.com/wp-content/uploads/2024/09/Lancome-SB.mp4",
+      "lieu": "", "nature": "itinérant", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Superbien",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "notes": ""
+    }
+  },
+  {
+    "id": "P013", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Gamescom — Soul Hackers 2", "date_livraison": "01/09/2022",
+      "client_direct": "Biborg", "client_final": "SEGA — Soul Hackers 2",
+      "brief": "Stand Gamescom : reconnaissance gestuelle + visuels génératifs + QR code de récupération.",
+      "tech_logicielles": "", "materiel": "Caméra/capteur gestuel, écran",
+      "devs_custom": "Reconnaissance gestuelle, visuels génératifs, génération QR code",
+      "perimetre_losmo": "partie technique", "secteur": "événementiel",
+      "liens": "https://www.biborg.com/work/sega-soul-hackers-2",
+      "lieu": "Cologne (Gamescom)", "nature": "éphémère", "duree_exploitation": "",
+      "public_cible": "Joueurs, public Gamescom", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "Biborg",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "notes": ""
+    }
+  },
+  {
+    "id": "P014", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Supernatural — LV The Book", "date_livraison": "28/05/2021",
+      "client_direct": "AKQA", "client_final": "Louis Vuitton",
+      "brief": "Mini-jeu mobile « shoes runner » intégré dans l'application Louis Vuitton « The Book ».",
+      "tech_logicielles": "Unity", "materiel": "Mobile (iOS / Android)",
+      "perimetre_losmo": "partie technique", "secteur": "activation de marque",
+      "lieu": "", "nature": "permanent", "duree_exploitation": "",
+      "public_cible": "Clients LV", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "AKQA", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "liens": "", "notes": ""
+    }
+  },
+  {
+    "id": "P015", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Pretty Woman", "date_livraison": "21/01/2021",
+      "client_direct": "ultranoir", "client_final": "Fred",
+      "brief": "Miroir interactif : écran tactile, dessin, photo, stickers, capteur cardiaque, Arduino, imprimante, filtre temps réel, iPad.",
+      "tech_logicielles": "", "materiel": "Écran tactile, capteur cardiaque, Arduino, imprimante, iPad",
+      "devs_custom": "Dessin, photo, stickers, filtre temps réel, intégration capteur cardiaque",
+      "perimetre_losmo": "partie technique", "secteur": "retail",
+      "liens": "https://www.ultranoir.com/en/works/pretty-woman-1529.html",
+      "lieu": "", "nature": "itinérant", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "ultranoir",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "notes": ""
+    }
+  },
+  {
+    "id": "P016", "statut": "à compléter", "pct_complete": 0, "derniere_modif": "",
+    "fields": {
+      "nom": "Valentino Echo", "date_livraison": "11/03/2020",
+      "client_direct": "84.paris", "client_final": "Valentino",
+      "brief": "Installation Axidraw (traceur stylo) — application Windows.",
+      "tech_logicielles": "", "materiel": "Axidraw (traceur stylo), Windows",
+      "perimetre_losmo": "partie technique", "secteur": "retail",
+      "lieu": "", "nature": "éphémère", "duree_exploitation": "",
+      "public_cible": "", "contraintes": "", "comment_choisi": "",
+      "idee_centrale": "", "parti_pris": "", "experience_visiteur": "",
+      "equipe_roles": "", "partenaires": "84.paris", "devs_custom": "",
+      "defis_techniques": "", "innovation_reutilisable": "",
+      "surface": "", "volumetrie": "", "frequentation": "", "engagement": "",
+      "nda": "", "credits": "", "liens": "", "notes": ""
+    }
+  }
+]
